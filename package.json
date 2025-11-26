@@ -1,0 +1,15 @@
+{
+  "name": "cafe24-year-end-party-2025",
+  "version": "1.0.0",
+  "description": "Cafe24 Hosting Platform Team 2025 Year-End Party Announcement",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["cafe24", "year-end-party", "announcement"],
+  "author": "Cafe24 Hosting Platform Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
